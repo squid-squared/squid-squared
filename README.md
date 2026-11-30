@@ -10,6 +10,10 @@
   <a href="#-a-smiling-squid"><img src="https://img.shields.io/badge/A%20Smiling%20Squid-indie%20games-FF6B7A?style=for-the-badge" alt="A Smiling Squid"></a>
 </p>
 
+<p align="center">
+  <img src="https://ghstats.dev/api/card?username=squid-squared" alt="GitHub Stats Card" />
+</p>
+
 ---
 
 ## About me
@@ -122,9 +126,5 @@ Have a project in mind, want to collaborate, or just want to talk engineering or
 Find me through **[blockviewer.org](https://blockviewer.org)**, or open an issue on any of my repos.
 
 ---
-
-<p align="center">
-  <img src="https://ghstats.dev/api/card?username=squid-squared" alt="GitHub Stats Card" />
-</p>
 
 <p align="center"><i>Building things that work. Engineering things that last.</i></p>
