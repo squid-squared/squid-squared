@@ -10,10 +10,6 @@
   <a href="#-a-smiling-squid"><img src="https://img.shields.io/badge/A%20Smiling%20Squid-indie%20games-FF6B7A?style=for-the-badge" alt="A Smiling Squid"></a>
 </p>
 
-<p align="center">
-  <img src="https://ghstats.dev/api/card?username=squid-squared" alt="GitHub Stats Card" />
-</p>
-
 ---
 
 ## About me
