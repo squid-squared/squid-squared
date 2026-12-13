@@ -97,15 +97,6 @@ administrative tooling and deployment infrastructure.
 
 ---
 
-#### A SMILING SQUID
-
-*Mobile mayhem, with tentacles.*
-
-Experimental independent games built around unconventional
-ideas, accessible gameplay and community participation.
-
----
-
 ### 03 / TECHNICAL STACK
 
 **LANGUAGES**
